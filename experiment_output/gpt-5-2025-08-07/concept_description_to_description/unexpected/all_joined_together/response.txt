@@ -1,0 +1,32 @@
+[
+  {
+    "path": "urn:submodel_2_0.some_id_short",
+    "explanation": "Property describes a non-watertight casing, while the concept describes a waterproof enclosure; these are opposite conditions.",
+    "suggestion": "Waterproof enclosure length"
+  },
+  {
+    "path": "urn:submodel_3_0.some_id_short",
+    "explanation": "Property allows corrosion rate > 0.10 mm/year, but the concept restricts it to ≤ 0.10 mm/year.",
+    "suggestion": "Maximum allowable corrosion rate (≤ 0.10 mm/year)"
+  },
+  {
+    "path": "urn:submodel_4_0.some_id_short",
+    "explanation": "Property refers to activation end time, while the concept refers to activation start time.",
+    "suggestion": "Product activation start time in seconds since 1970-01-01 UTC"
+  },
+  {
+    "path": "urn:submodel_6_0.some_id_short",
+    "explanation": "Property is about tire pressure in PSI, while the concept is atmospheric pressure in hPa; both the domain and unit differ.",
+    "suggestion": "Atmospheric pressure sensor measurement in hectopascals (hPa)"
+  },
+  {
+    "path": "urn:submodel_7_0.some_id_short",
+    "explanation": "Property states a lower water pressure limit, whereas the concept states an upper water pressure limit.",
+    "suggestion": "Upper water pressure limit"
+  },
+  {
+    "path": "urn:submodel_9_0.some_id_short",
+    "explanation": "Property specifies voltage under rated load, while the concept is EMF (open-circuit voltage) with no load; load condition mismatch.",
+    "suggestion": "Battery electromotive force (EMF) at 100 percent state of charge (SOC) at 25°C"
+  }
+]
