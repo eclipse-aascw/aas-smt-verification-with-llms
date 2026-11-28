@@ -362,10 +362,6 @@ def main(prog: str) -> int:
 
         assert prompt_response is not None
 
-        # NOTE (mristin):
-        # We separate the de-serialization logic from the request/receive function
-        # so that we can use the function in the experiments as well.
-
         try:
             response_json = json.loads(prompt_response.response)
         except json.JSONDecodeError as exception:

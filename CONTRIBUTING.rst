@@ -254,8 +254,6 @@ Usually, you change ``aasing_v3_1.py`` and copy the change over to ``aasing_v3_0
 If a definition needs to differ between the versions on purpose, list it together with the reason in ``EXCEPTIONS`` of ``dev/tests/test_version_modules_in_sync.py``.
 The test also fails if a listed definition is identical in both copies, so that the exceptions do not go stale.
 
-The experiments run on data in AAS V3.0, so they use ``aasing_v3_0.py``.
-
 Pre-commit Checks
 =================
 
@@ -326,9 +324,7 @@ Development Tooling
 The main package lives under ``aas_smt_verification_with_llms/``.
 The development tooling lives under `dev/`_:
 
-* ``dev/continuous_integration/`` -- the pre-commit checks and their configuration,
-* ``dev/dev_scripts/`` -- the scripts used to generate the test cases and evaluate the experiments,
-* ``dev/experiments/`` -- the scripts that run the experiments, and
+* ``dev/continuous_integration/`` -- the pre-commit checks and their configuration, and
 * ``dev/tests/`` -- the unit tests.
 
 The scripts are hopefully self-explaining.

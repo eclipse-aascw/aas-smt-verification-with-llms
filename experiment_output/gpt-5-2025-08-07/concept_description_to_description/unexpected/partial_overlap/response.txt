@@ -1,7 +1,0 @@
-[
-  {
-    "path": "some_id_short",
-    "explanation": "The property describes a tire pressure measurement in PSI, but the attached concept description specifies atmospheric pressure in hPa. The measured phenomenon and the unit both differ.",
-    "suggestion": "Assign a concept description for 'Tire pressure sensor measurement in pounds per square inch (PSI)' to this property; alternatively, change the property's description and unit to 'Atmospheric pressure sensor measurement in hectopascals (hPa)' to match the current concept."
-  }
-]
