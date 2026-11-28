@@ -112,8 +112,6 @@ def main() -> int:
         reformat_targets = [
             "aas_smt_verification_with_llms",
             "dev/continuous_integration",
-            "dev/dev_scripts",
-            "dev/experiments",
             "dev/tests",
         ]
 
@@ -142,8 +140,6 @@ def main() -> int:
         ssort_targets = [
             "aas_smt_verification_with_llms",
             "dev/continuous_integration",
-            "dev/dev_scripts",
-            "dev/experiments",
             "dev/tests",
         ]
 
@@ -183,8 +179,6 @@ def main() -> int:
         mypy_targets = [
             "aas_smt_verification_with_llms",
             "dev/continuous_integration",
-            "dev/dev_scripts",
-            "dev/experiments",
             "dev/tests",
         ]
         config_file = pathlib.Path("dev/continuous_integration") / "mypy.ini"
@@ -212,8 +206,6 @@ def main() -> int:
         ruff_targets = [
             "aas_smt_verification_with_llms",
             "dev/continuous_integration",
-            "dev/dev_scripts",
-            "dev/experiments",
             "dev/tests",
         ]
         config = pathlib.Path("dev/continuous_integration") / "ruff.toml"

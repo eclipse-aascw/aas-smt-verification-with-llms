@@ -21,7 +21,6 @@ dependencies = [
     "reuse==6.3.0",
     "tomli==2.5.0; python_version < '3.11'",
     "types-requests==2.32.4.20250913",
-    "types-tqdm==4.67.0.20250809",
     # NOTE (mristin):
     # We pin asttokens below 3 to stay compatible with icontract.
     "asttokens==2.4.1",
@@ -30,10 +29,6 @@ dependencies = [
 [tool.setuptools]
 packages = [
     "continuous_integration",
-    "dev_scripts",
-    "dev_scripts.evaluate_experiments",
-    "dev_scripts.generate_minimal_examples",
-    "experiments",
     "tests",
 ]
 

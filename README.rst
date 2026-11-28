@@ -76,13 +76,3 @@ Contributing
 See `CONTRIBUTING.rst`_.
 
 .. _CONTRIBUTING.rst: https://github.com/eclipse-aascw/aas-smt-verification-with-llms/tree/main/CONTRIBUTING.rst
-
-Experiments
-===========
-For experiment set up, see `EXPERIMENTS.rst`_.
-
-.. _EXPERIMENTS.rst: https://github.com/eclipse-aascw/aas-smt-verification-with-llms/tree/main/EXPERIMENTS.rst
-
-The datasheet to the dataset is available at `DATASHEET.md`_.
-
-.. _DATASHEET.md: https://github.com/eclipse-aascw/aas-smt-verification-with-llms/tree/main/DATASHEET.md

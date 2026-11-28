@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: MIT
 
-"""Provide common data structures used both in the program and the experiments."""
+"""Provide common data structures used throughout the program."""
 
 import io
 import re

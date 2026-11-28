@@ -16,8 +16,7 @@ def build(
     """
     Construct the basic command-line argument parser.
 
-    The parser includes the arguments shared across different experiments. Each
-    experiment script is expected to add more arguments if necessary.
+    The parser includes the arguments for choosing and configuring the LLM backend.
     """
     parser = argparse.ArgumentParser(prog=prog, description=description)
     sub = parser.add_subparsers(
