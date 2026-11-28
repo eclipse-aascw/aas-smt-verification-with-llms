@@ -3,6 +3,14 @@
     Please keep this file at 72 line width so that we can copy-paste
     the release logs directly into commit messages.
 
+1.0.0rc5 (2026-11-28)
+=====================
+* Move the repository to the Eclipse Foundation GitHub
+
+This is a re-release with no functional changes. All the URLs now
+point to the repository under the Eclipse Foundation on GitHub
+(``eclipse-aascw/aas-smt-verification-with-llms``).
+
 1.0.0rc4 (2026-11-28)
 =====================
 * Support AAS versions 3.1 and 3.2 (#57)
