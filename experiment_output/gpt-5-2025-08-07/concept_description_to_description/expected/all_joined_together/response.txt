@@ -1,0 +1,7 @@
+[
+  {
+    "path": "urn:submodel_2_0.some_id_short",
+    "explanation": "Property says 'Water-resistant housing length' while the concept description says 'Waterproof enclosure length'. 'Water-resistant' and 'waterproof' imply different ingress protection levels, and 'housing' vs 'enclosure' are not guaranteed synonyms.",
+    "suggestion": "Water-resistant housing length"
+  }
+]
